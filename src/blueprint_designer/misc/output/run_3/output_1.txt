@@ -1,0 +1,10 @@
+==== FINAL (run 3) ====
+sequence      : GAUCGUUACAGUUCGCUGUGACGAUC
+target        : (((((((((((....)))))))))))
+mfe structure : (((((((((((....)))))))))))
+bp_distance   : 0
+mfe           : -14.70
+Ensemble Diversity : 0.06
+slices        : 1
+Ribosomal RNA used: false
+GC Content: 50.00%
